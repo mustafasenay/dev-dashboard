@@ -1,0 +1,68 @@
+body {
+  background-color: #1B263B;
+}
+
+.github-card {
+  overflow-y: scroll;
+}
+
+.github-card::-webkit-scrollbar {
+  width: 4px;
+  /* scrollbar kalınlığı */
+}
+
+.github-card::-webkit-scrollbar-track {
+  background: #E0E1DD;
+  /* arka plan */
+  border-radius: 5px;
+}
+
+.github-card::-webkit-scrollbar-thumb {
+  background: #415A77;
+  /* kaydırma çubuğu rengi */
+  border-radius: 5px;
+}
+
+.github-card::-webkit-scrollbar-thumb:hover {
+  background: #778DA9;
+  /* hover rengi */
+}
+
+.news-card {
+  overflow-y: scroll;
+}
+
+.news-card::-webkit-scrollbar {
+  width: 4px;
+  /* scrollbar kalınlığı */
+}
+
+.news-card::-webkit-scrollbar-track {
+  background: #E0E1DD;
+  /* arka plan */
+  border-radius: 5px;
+}
+
+.news-card::-webkit-scrollbar-thumb {
+  background: #415A77;
+  /* kaydırma çubuğu rengi */
+  border-radius: 5px;
+}
+
+.news-card::-webkit-scrollbar-thumb:hover {
+  background: #778DA9;
+  /* hover rengi */
+}
+
+.kanban-card .edit-icon {
+  position: absolute;
+  top: 6px;
+  right: 30px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.kanban-card:hover .edit-icon {
+  opacity: 1;
+}
